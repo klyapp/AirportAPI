@@ -23,7 +23,7 @@ REST API для управления аэропортами.
 - Docker
 - AutoMapper
 - FluentValidation
-- Swagger/OpenAPI
+- Swagger
 
 
 ## Возможности
