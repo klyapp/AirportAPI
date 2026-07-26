@@ -39,8 +39,12 @@ API позволяет:
 
 ## Архитектура проекта
 
-AirportAPI
-Controllers - обработка HTTP запросов
-Services - бизнес-логика приложения
-Repositories - работа с базой данных
-Data - Entity Framework Core
+ - AirportAPI
+ - Controllers - обработка HTTP запросов
+ - Services - бизнес-логика приложения
+ - Repositories - работа с базой данных
+ - Data - Entity Framework Core
+
+## Swagger
+<img width="1440" height="932" alt="image" src="https://github.com/user-attachments/assets/7968c479-2b82-44f7-8558-972058433f25" />
+
