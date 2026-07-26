@@ -48,7 +48,9 @@ builder.Services.AddDbContext<AirportDbContext>(options =>
 
 builder.Services.AddScoped<IAirportRepository, AirportRepository>();
 builder.Services.AddScoped<IAirportService, AirportService>();
-builder.Services.AddAutoMapper(typeof(AirportProfile));
+builder.Services.AddAutoMapper(cfg =>
+{
+}, typeof(AirportProfile));
 
 var app = builder.Build();
 
